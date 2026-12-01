@@ -259,6 +259,14 @@ section{position:relative}
 /* Ord for ord, samme myke overgang som Om oss-teksten (.sw) */
 .js #ja-vi-kan .poster-text span{opacity:.16;transition:opacity .3s linear;will-change:opacity}
 .js #ja-vi-kan .poster-text span.on{opacity:1}
+/* Telefon og nettbrett: ordene er ferdigtegnede bilder (assets/jvk-*.png) i stedet for det tunge SVG-filteret,
+   så de tones inn uten å hakke. Teksten ligger der fortsatt for skjermlesere og søk. */
+@media (max-width:999px){
+  #ja-vi-kan .poster-text span{filter:none;width:fit-content;color:transparent;-webkit-text-stroke-color:transparent;background:no-repeat 0 0/100% 100%}
+  #ja-vi-kan .poster-text span:nth-child(1){background-image:url("assets/jvk-1.png")}
+  #ja-vi-kan .poster-text span:nth-child(2){background-image:url("assets/jvk-2.png")}
+  #ja-vi-kan .poster-text span:nth-child(3){background-image:url("assets/jvk-3.png")}
+}
 
 /* ---------- Tjenester ---------- */
 /* ---------- Tjenester: blaliste (Apple-stil) ---------- */
