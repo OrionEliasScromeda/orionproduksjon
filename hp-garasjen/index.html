@@ -211,7 +211,8 @@ section{position:relative}
   filter:drop-shadow(0 1px 0 rgba(0,0,0,.05))}
 .on-yellow{--poster-ink:#1a1712}
 .poster{position:relative}
-.poster::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.6 .6 .6 0 .12 .6 .6 .6 0 .12 .6 .6 .6 0 .12 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23g)'/%3E%3C/svg%3E");background-size:220px 220px;mix-blend-mode:multiply;opacity:.85}
+/* Korn: svarte prikker med riktig styrke i stedet for fargeblanding (samme utseende, mye lettere å tegne) */
+.poster::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.3 -.3 -.3 0 .44'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23g)'/%3E%3C/svg%3E");background-size:220px 220px;opacity:1}
 .poster::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .92 0 0 0 26 -18.2'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23s)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='380'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .05 0 0 0 30 -22.4'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23d)'/%3E%3C/svg%3E");background-size:420px 420px,380px 380px;opacity:.75}
 .poster-inner{z-index:1}
 .poster{background-color:#f3ba00}
@@ -266,6 +267,8 @@ section{position:relative}
   #ja-vi-kan .poster-text span:nth-child(1){background-image:url("assets/jvk-1.png")}
   #ja-vi-kan .poster-text span:nth-child(2){background-image:url("assets/jvk-2.png")}
   #ja-vi-kan .poster-text span:nth-child(3){background-image:url("assets/jvk-3.png")}
+  /* Faste lag iPhone kan flytte rundt ved scrolling uten å tegne dem på nytt */
+  #ja-vi-kan .poster-wrench,#ja-vi-kan .poster-ghost,#ja-vi-kan.poster::after,#ja-vi-kan.poster::before{transform:translateZ(0);backface-visibility:hidden}
 }
 
 /* ---------- Tjenester ---------- */
