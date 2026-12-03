@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="no" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Lett versjon: alle mobiler/nettbrett, svake maskiner (≤ 4 GB minne), sparemodus, treg tilkobling eller lav bildefrekvens
+       får html.lite – samme design, men uten de tyngste effektene. Test med ?lite eller ?full (huskes i fanen). */
+    (function () { try {
+      var d = document.documentElement, n = navigator, c = n.connection || {}, q = location.search, k = 'orion-lite', s = sessionStorage, m;
+      if (matchMedia('(pointer: coarse)').matches) d.classList.add('touch');   // mobil/nettbrett
+      if (/[?&]full\b/.test(q)) s.setItem(k, '0'); else if (/[?&]lite\b/.test(q)) s.setItem(k, '1');
+      m = s.getItem(k);
+      // to versjoner: PC får alltid den fulle, telefon/nettbrett alltid den lette (?lite / ?full overstyrer)
+      if (m ? m === '1' : d.classList.contains('touch')) d.classList.add('lite');
+    } catch (e) {} })();
+  </script>
+  <title>Stjerneanimasjonen – Orion Produksjon</title>
+  <meta name="description" content="Prøv stjerneanimasjonen fra forsiden til Orion Produksjon – en håndtegnet tråd som følger scrollingen din.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    :root {
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    body { font-family: var(--font-text); -webkit-font-smoothing: antialiased; background: #000; color: #fff; }
+    .lglass.lglass {
+      --glass-r: 999px;
+      border-radius: var(--glass-r);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.20), rgba(255,255,255,0.06) 55%, rgba(255,255,255,0.10));
+      -webkit-backdrop-filter: blur(10px) saturate(160%) brightness(1.04);
+              backdrop-filter: blur(10px) saturate(160%) brightness(1.04);
+      box-shadow:
+        inset 0 1px 0.5px rgba(255,255,255,0.65),
+        inset 0 -1px 1px rgba(255,255,255,0.18),
+        inset 0 0 0 1px rgba(255,255,255,0.16),
+        inset 0 0 18px rgba(255,255,255,0.06),
+        0 10px 28px rgba(0,0,0,0.22),
+        0 1px 3px rgba(0,0,0,0.16);
+      transition: transform .25s cubic-bezier(.2, 1.4, .4, 1), box-shadow .25s;
+    }
+    .lglass::before {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      background: radial-gradient(120% 90% at 28% -10%, rgba(255,255,255,0.38), rgba(255,255,255,0) 55%);
+      mix-blend-mode: screen; opacity: .8;
+    }
+    .lglass > * { position: relative; z-index: 1; }
+    .lglass:active { transform: scale(.96); }
+    /* Enkel topplinje: tilbake til tjenestene */
+    .st-bar { position: fixed; top: 16px; left: 16px; right: 16px; z-index: 20; display: flex; justify-content: space-between; align-items: center; pointer-events: none; }
+    .st-bar a { pointer-events: auto; display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 16px 0 10px; border-radius: 999px;
+      color: #f5f5f7; text-decoration: none; font-size: 15px; font-weight: 500; background: rgba(20, 20, 22, .6); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
+    .st-bar svg { width: 18px; height: 18px; }
+    .st-tag { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: rgba(245, 245, 247, .45); }
+    /* Etter animasjonen */
+    .st-end { position: relative; z-index: 2; background: #000; padding: 22vh 24px 18vh; text-align: center; }
+    .st-end h2 { font-family: var(--font-display); font-size: clamp(32px, 5vw, 56px); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; }
+    .st-end p { margin: 16px auto 0; max-width: 34ch; color: rgba(245, 245, 247, .7); font-size: 18px; line-height: 1.45; }
+    .st-btns { margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .st-btns a, .st-btns button { font: 500 16px/1 var(--font-text); padding: 15px 24px; border-radius: 999px; border: 0; cursor: pointer; text-decoration: none;
+      color: #f5f5f7; background: rgba(255, 255, 255, .1); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); }
+    .st-btns .primary { background: #f5f5f7; color: #000; box-shadow: none; }
+  </style>
+  <link rel="stylesheet" href="css/thread.css">
+  <link rel="stylesheet" href="css/create.css">
+</head>
+<body>
+  <header class="st-bar">
+    <a href="tjenester.html#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tjenester</a>
+    <span class="st-tag">Scroll for å spille av</span>
+  </header>
+
+  <main class="thread-front" id="top">
+    <div class="front-dim" aria-hidden="true"></div>
+    <div class="front-rise" aria-hidden="true"></div>
+    <canvas id="thread" aria-hidden="true"></canvas>
+    <canvas id="thread-top" aria-hidden="true"></canvas>
+    <h1 class="visually-hidden">Stjerneanimasjonen</h1>
+    <section class="tsec hero" aria-label="Stjerneanimasjonen"></section>
+    <section class="tsec">
+      <div class="tbox lglass">
+          <h2>Stjerneanimasjonen</h2>
+          <p class="lead">Den håndtegnede tråden fra forsiden – her kan du prøve den i fred.</p>
+          <p class="body">Scroll sakte eller fort, og gjerne tilbake igjen. Tråden følger deg hele veien, og stjerna leder an.</p>
+      </div>
+    </section>
+    <section class="tsec">
+      <div class="tbox lglass right">
+          <h2>Tegnet i kode.</h2>
+          <p class="body">Alt tegnes på nytt mens du ser på – ingen video. Strekene skjelver litt, som om de var tegnet for hånd.</p>
+      </div>
+    </section>
+    <section class="tsec">
+      <div class="tbox lglass ring">
+          <h2>Rundt og foran.</h2>
+          <p class="body">Her slynger tråden seg rundt boksen og krysser foran glasset før den fortsetter ned.</p>
+      </div>
+    </section>
+    <section class="tsec last">
+      <div class="tbox lglass center">
+          <h2>Vil du ha noe lignende?</h2>
+          <p class="body">Animasjon kan lages for din logo, din nettside eller ditt neste prosjekt.</p>
+      </div>
+    </section>
+  </main>
+
+  <section class="st-end" aria-labelledby="st-end-t">
+    <h2 id="st-end-t">Animasjon som får deg til å skille deg ut.</h2>
+    <p>Logo, grafikk og bevegelse – laget med samme omtanke som filmene.</p>
+    <div class="st-btns">
+      <button type="button" id="st-again">Spill av igjen</button>
+      <a class="primary" href="index.html?kontakt">Diskuter en idé</a>
+      <a href="tjenester.html#design">Tilbake til tjenestene</a>
+    </div>
+  </section>
+
+  <script src="js/thread.js"></script>
+  <script>
+    document.getElementById('st-again').addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>
