@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="no" class="kf-html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    /* Lett versjon: alle mobiler/nettbrett, svake maskiner (≤ 4 GB minne), sparemodus, treg tilkobling eller lav bildefrekvens
+       får html.lite – samme design, men uten de tyngste effektene. Test med ?lite eller ?full (huskes i fanen). */
+    (function () { try {
+      var d = document.documentElement, n = navigator, c = n.connection || {}, q = location.search, k = 'orion-lite', s = sessionStorage, m;
+      if (matchMedia('(pointer: coarse)').matches) d.classList.add('touch');   // mobil/nettbrett
+      if (/[?&]full\b/.test(q)) s.setItem(k, '0'); else if (/[?&]lite\b/.test(q)) s.setItem(k, '1');
+      m = s.getItem(k);
+      // to versjoner: PC får alltid den fulle, telefon/nettbrett alltid den lette (?lite / ?full overstyrer)
+      if (m ? m === '1' : d.classList.contains('touch')) d.classList.add('lite');
+    } catch (e) {} })();
+  </script>
+  <title>Nettsider og digitale løsninger – Orion Produksjon</title>
+  <meta name="description" content="Nettsider og digitale løsninger fra Orion Produksjon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/om.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <link rel="stylesheet" href="css/gnav.css">
+  <link rel="stylesheet" href="css/konfig.css">
+</head>
+<body id="top">
+  <a class="skip" href="#innhold">Hopp til innhold</a>
+  <!-- Topplinje -->
+  <!-- Menylinja øverst (som apple.com), samme som på forsiden -->
+    <header class="gn">
+      <div class="gn-in">
+        <a class="gn-logo" href="index.html" aria-label="Orion Produksjon – forsiden"><img src="img/orion-mark.svg" alt="" width="15" height="15"></a>
+        <ul class="gn-links">
+          <li data-fly="om"><a href="om.html">Om</a></li>
+          <li data-fly="film"><a href="tjenester.html#film">Film og video</a></li>
+          <li data-fly="nettsider" class="active"><a href="nettsider.html">Nettsider</a></li>
+          <li data-fly="mark" class="gn-soon"><span tabindex="0" aria-disabled="true">Markedsføring</span></li>
+          <li data-fly="ai" class="gn-soon"><span tabindex="0" aria-disabled="true">AI</span></li>
+          <li data-fly="app" class="gn-soon"><span tabindex="0" aria-disabled="true">App</span></li>
+          <li data-fly="priser"><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li>
+          <li data-fly="gaver"><a href="gaver.html">Gaver</a></li>
+          <li class="gn-keep gn-go"><a href="tjenester.html">Kom i gang</a></li>
+        </ul>
+      </div>
+      <div class="gn-fly" aria-hidden="true">
+        <div class="gn-fly-sec" data-fly="om">
+          <div class="gn-fly-col"><h2>Om Orion Produksjon</h2><ul class="gn-fly-big"><li><a href="om.html">Om Orion</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="personvern.html">Personvern</a></li><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="film">
+          <div class="gn-fly-col"><h2>Film og videoproduksjon</h2><ul class="gn-fly-big"><li><a href="tjenester.html#film">Film &amp; videoproduksjon</a></li><li><a href="tjenester.html#foto">Foto &amp; drone</a></li><li><a href="tjenester.html#design">Grafisk design &amp; animasjon</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="index.html#arbeid">Tidligere prosjekter</a></li><li><a href="stjerne.html">Prøv stjerneanimasjonen</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="nettsider">
+          <div class="gn-fly-col"><h2>Nettsider &amp; digitale løsninger</h2><ul class="gn-fly-big"><li><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li><li><a href="nettsider.html#bygg">Bygg din nettside</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="mark">
+          <div class="gn-fly-col"><h2>Markedsføring &amp; strategi</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Synlighet, annonser og innhold som treffer riktig.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="ai">
+          <div class="gn-fly-col"><h2>AI &amp; automatisering</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Smarte verktøy som sparer deg for tid.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="app">
+          <div class="gn-fly-col"><h2>App</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Egne apper for iPhone og Android.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="priser">
+          <div class="gn-fly-col"><h2>Priser</h2><ul class="gn-fly-big"><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li><li><a href="index.html?pris">Beregn en pris</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="gaver">
+          <div class="gn-fly-col"><h2>Gaver</h2><ul class="gn-fly-big"><li><a href="gaver.html">Gi bedriften en gave</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+      </div>
+    </header>
+    <div class="gn-dim" aria-hidden="true"></div>
+  <header class="om-top">
+    <a class="om-pill om-back" href="index.html" aria-label="Tilbake til forsiden">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Orion</span>
+    </a>
+    <div class="om-right">
+      <a class="om-pill" href="index.html?kontakt">Kontakt</a>
+    <button class="om-pill menu-btn" type="button" aria-label="Meny" aria-expanded="false" aria-controls="meny">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line class="l l1" x1="4" y1="6" x2="20" y2="6"/><line class="l l2" x1="4" y1="12" x2="20" y2="12"/><line class="l l3" x1="4" y1="18" x2="20" y2="18"/>
+      </svg>
+    </button>
+    </div>
+  </header>
+  <div class="topbar">
+    <div class="nav-scrim" aria-hidden="true"></div>
+    <nav class="nav" id="meny" aria-label="Hovedmeny">
+      <div class="mm">
+        <div class="mm-pane mm-main">
+          <div class="mm-col mm-primary">
+            <h2 class="mm-label">Tjenester</h2>
+            <ul class="mm-big">
+              <li style="--k:0"><a href="om.html">Om</a></li>
+              <li style="--k:1"><a class="mm-more" href="tjenester.html#film" aria-controls="mm-film"><span class="mm-more-text">Film og videoproduksjon<small>3 tjenester · Film, foto &amp; drone, design</small></span><span class="mm-badge" aria-hidden="true"><svg class="mm-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+              <li style="--k:2"><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li>
+              <li style="--k:3"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">Markedsføring &amp; strategi<span class="soon-wrap"><span class="soon-tag">Kommer snart</span></span></a></li>
+              <li style="--k:4"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">AI &amp; automatisering<span class="soon-wrap"><span class="soon-tag">Kommer snart</span></span></a></li>
+              <li style="--k:5"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">App<span class="soon-wrap"><span class="soon-tag">Kommer</span></span></a></li>
+              <li style="--k:6"><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li>
+            </ul>
+          </div>
+          <div class="mm-col mm-secondary mm-film-col" style="--k:5">
+            <h2 class="mm-label">Film og videoproduksjon</h2>
+            <ul class="mm-small"><li><a href="tjenester.html#film">Film &amp; videoproduksjon</a></li><li><a href="tjenester.html#foto">Foto &amp; drone</a></li><li><a href="tjenester.html#design">Grafisk design &amp; animasjon</a></li></ul>
+          </div>
+          <div class="mm-col mm-secondary" style="--k:6">
+            <h2 class="mm-label">Kom i gang</h2>
+            <ul class="mm-small">
+              <li><a href="index.html?kontakt">Ta kontakt</a></li>
+              <li><a href="index.html?kontakt">Diskuter en idé</a></li>
+              <li><a href="index.html?pris">Beregn en pris</a></li>
+              <li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mm-pane mm-sub" id="mm-film">
+          <button class="mm-back" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tjenester</span></button>
+          <h2 class="mm-label">Film og videoproduksjon</h2>
+          <ul class="mm-big"><li style="--k:0"><a href="tjenester.html#film">Film &amp; videoproduksjon</a></li><li style="--k:1"><a href="tjenester.html#foto">Foto &amp; drone</a></li><li style="--k:2"><a href="tjenester.html#design">Grafisk design &amp; animasjon</a></li></ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Nettsider & digitale løsninger – tom side foreløpig -->
+  <main id="innhold" class="kf">
+    <header class="kf-head">
+      <div class="kf-head-in">
+        <p class="kf-eyebrow">Nettsider og digitale løsninger</p>
+        <h1>Bygg nettsiden din.</h1>
+        <p>Alle nettsider vi lager er skreddersydd og designet etter dine behov. Byggeren gir deg oversikt over funksjonene vi tilbyr og hva du kan forvente – og ingenting bestilles før du har snakket med oss.</p>
+        <a class="kf-start" href="#bygg">Start å bygge</a>
+      </div>
+      <a class="kf-down" href="#bygg" aria-label="Gå til byggeren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></a>
+    </header>
+    <div class="kf-grid" id="bygg">
+      <span class="kf-stage-mark" aria-hidden="true"></span>
+      <div class="kf-sheet-bg" aria-hidden="true"></div>
+      <div class="kf-stage" aria-label="Forhåndsvisning av nettsiden">
+        <div class="kf-stage-bar">
+          <span class="kf-live"><i></i>Forhåndsvisning</span>
+          <span class="kf-seg" role="group" aria-label="Vis som"><button type="button" data-mode="pc" aria-pressed="true">PC</button><button type="button" data-mode="mob" aria-pressed="false">Mobil</button></span>
+          <button type="button" class="kf-hide kf-links-btn" style="appearance:none;border:0;background:none;font:inherit;font-size:17px;font-weight:600;color:#0071e3;cursor:pointer">Ferdig</button>
+        </div>
+        <div class="kf-screen">
+          <div class="kf-device pc">
+            <!-- iPhone 17 Pro Max som vektor (mål fra mockup): metallramme, svart kant, knapper og Dynamic Island -->
+            <svg class="kf-phone" viewBox="0 0 418 872" aria-hidden="true">
+              <defs>
+                <linearGradient id="kfMetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d5d61"/><stop offset=".03" stop-color="#a9a9ad"/><stop offset=".08" stop-color="#77777b"/><stop offset=".92" stop-color="#77777b"/><stop offset=".97" stop-color="#a9a9ad"/><stop offset="1" stop-color="#5d5d61"/></linearGradient>
+                <linearGradient id="kfBtn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a4a4e"/><stop offset=".5" stop-color="#9a9a9e"/><stop offset="1" stop-color="#5a5a5e"/></linearGradient>
+              </defs>
+              <rect x="-3.4" y="181" width="6" height="40" rx="2.2" fill="url(#kfBtn)"/>
+              <rect x="-3.4" y="253" width="6" height="64" rx="2.2" fill="url(#kfBtn)"/>
+              <rect x="-3.4" y="337" width="6" height="64" rx="2.2" fill="url(#kfBtn)"/>
+              <rect x="415.4" y="276" width="6" height="105" rx="2.2" fill="url(#kfBtn)"/>
+              <rect x="0" y="0" width="418" height="872" rx="72" fill="url(#kfMetal)"/>
+              <rect x=".6" y=".6" width="416.8" height="870.8" rx="71.4" fill="none" stroke="#c9c9cd" stroke-width="1.2" opacity=".7"/>
+              <rect x="5.6" y="5.6" width="406.8" height="860.8" rx="66.6" fill="#0a0a0b"/>
+              <rect x="6.3" y="6.3" width="405.4" height="859.4" rx="66" fill="none" stroke="#2c2c2e" stroke-width="1"/>
+            </svg>
+            <!-- MacBook Pro 14" som vektor (mål fra mockup): lokk med svart kant, notch, hengsel og aluminiumsfot -->
+            <svg class="kf-mac" viewBox="0 0 1614 978" aria-hidden="true">
+              <defs>
+                <linearGradient id="kfBase" x1="0" y1="907" x2="0" y2="969" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ececed"/><stop offset=".06" stop-color="#d6d6d7"/><stop offset=".38" stop-color="#d4d4d5"/><stop offset=".5" stop-color="#bfc0c1"/><stop offset=".6" stop-color="#9d9e9f"/><stop offset=".7" stop-color="#8f9091"/><stop offset=".79" stop-color="#a8a9aa"/><stop offset=".87" stop-color="#c5c6c7"/><stop offset=".93" stop-color="#d1d1d1"/><stop offset="1" stop-color="#bdbebf"/></linearGradient>
+                <linearGradient id="kfBaseEnd" x1="0" y1="0" x2="1614" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".008" stop-color="#000" stop-opacity="0"/><stop offset=".992" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+                <linearGradient id="kfGroove" x1="0" y1="907" x2="0" y2="925" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafafa"/><stop offset=".6" stop-color="#f1f1f2"/><stop offset="1" stop-color="#dcdcdd"/></linearGradient>
+                <linearGradient id="kfFoot" x1="0" y1="966" x2="0" y2="978" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8a8a8c"/><stop offset=".4" stop-color="#232324"/><stop offset="1" stop-color="#5e5e60"/></linearGradient>
+                <linearGradient id="kfLidEdge" x1="0" y1="0" x2="0" y2="910" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e2e3e4"/><stop offset=".5" stop-color="#b9babb"/><stop offset="1" stop-color="#cfd0d1"/></linearGradient>
+              </defs>
+              <rect x="94" y="964" width="96" height="14" rx="5" fill="url(#kfFoot)"/>
+              <rect x="1424" y="964" width="96" height="14" rx="5" fill="url(#kfFoot)"/>
+              <path d="M144 27Q144 0 171 0H1443Q1470 0 1470 27V906H144Z" fill="url(#kfLidEdge)"/>
+              <path d="M147 28.5Q147 3 172.5 3H1441.5Q1467 3 1467 28.5V906H147Z" fill="#0b0b0c"/>
+              <path d="M150 30Q150 6 174 6H1440Q1464 6 1464 30V906H150Z" fill="none" stroke="#2a2a2c" stroke-width="1.5"/>
+              <rect x="147" y="872" width="1320" height="31" fill="#2a2a2a"/>
+              <rect x="147" y="903" width="1320" height="3" fill="#000"/>
+              <path d="M6 907H1608Q1614 907 1614 914Q1608 952 1597 964Q1592 969 1584 969H30Q22 969 17 964Q6 952 0 914Q0 907 6 907Z" fill="url(#kfBase)"/>
+              <path d="M6 907H1608Q1614 907 1614 914Q1608 952 1597 964Q1592 969 1584 969H30Q22 969 17 964Q6 952 0 914Q0 907 6 907Z" fill="url(#kfBaseEnd)"/>
+              <path d="M8 907.8H1606" stroke="#fff" stroke-width="1.6" opacity=".8"/>
+              <path d="M667 907C681 907 684 924 701 924H908C925 924 928 907 942 907Z" fill="url(#kfGroove)"/>
+              <path d="M667 907C681 907 684 924 701 924M908 924C925 924 928 907 942 907" fill="none" stroke="#6a6a6c" stroke-width="2" opacity=".75"/>
+            </svg>
+            <div class="kf-scr">
+            <div class="kf-menubar" aria-hidden="true"><span class="kf-mb-l"><b>Safari</b><span>Arkiv</span><span>Rediger</span><span>Vis</span><span>Historikk</span><span>Bokmerker</span><span>Vindu</span><span>Hjelp</span></span><span class="kf-mb-r"><svg viewBox="0 0 17 12"><path d="M8.5 2.3c2.5 0 4.8 1 6.5 2.6.2.2.5.2.7 0l1.1-1.1c.2-.2.2-.5 0-.7A11.2 11.2 0 0 0 8.5 0C5.4 0 2.6 1.2.5 3.1c-.2.2-.2.5 0 .7l1.1 1.1c.2.2.5.2.7 0 1.7-1.6 4-2.6 6.2-2.6zm0 3.6c1.5 0 2.9.6 3.9 1.5.2.2.5.2.7 0l1.1-1.1c.2-.2.2-.5 0-.7a7.7 7.7 0 0 0-11.4 0c-.2.2-.2.5 0 .7l1.1 1.1c.2.2.5.2.7 0 1-.9 2.4-1.5 3.9-1.5zm2.3 3.3c.2-.2.2-.5 0-.7a3.3 3.3 0 0 0-4.6 0c-.2.2-.2.5 0 .7l1.9 1.9c.2.2.5.2.7 0z"/></svg><span class="kf-mb-bat"></span><span>tir. 1. des.&nbsp; 9:41</span></span></div>
+            <div class="kf-status" aria-hidden="true"><span class="kf-st-l">9:41</span><span class="kf-st-r"><svg class="kf-sig" viewBox="0 0 19 12"><rect x="0" y="7.6" width="3.3" height="4.4" rx="1"/><rect x="5.2" y="5.1" width="3.3" height="6.9" rx="1"/><rect x="10.4" y="2.6" width="3.3" height="9.4" rx="1"/><rect x="15.6" y="0" width="3.3" height="12" rx="1" opacity=".35"/></svg><svg class="kf-wifi" viewBox="0 0 17 12"><path d="M8.5 2.3c2.5 0 4.8 1 6.5 2.6.2.2.5.2.7 0l1.1-1.1c.2-.2.2-.5 0-.7A11.2 11.2 0 0 0 8.5 0C5.4 0 2.6 1.2.5 3.1c-.2.2-.2.5 0 .7l1.1 1.1c.2.2.5.2.7 0 1.7-1.6 4-2.6 6.2-2.6zm0 3.6c1.5 0 2.9.6 3.9 1.5.2.2.5.2.7 0l1.1-1.1c.2-.2.2-.5 0-.7a7.7 7.7 0 0 0-11.4 0c-.2.2-.2.5 0 .7l1.1 1.1c.2.2.5.2.7 0 1-.9 2.4-1.5 3.9-1.5zm2.3 3.3c.2-.2.2-.5 0-.7a3.3 3.3 0 0 0-4.6 0c-.2.2-.2.5 0 .7l1.9 1.9c.2.2.5.2.7 0z"/></svg><span class="kf-bat"><b>47</b></span></span></div>
+            <div class="kf-chrome"><span class="kf-dots"><i></i><i></i><i></i></span><span class="kf-url"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V8a3 3 0 0 0-6 0z"/></svg><span class="kf-url-t">dinbedrift.no</span></span></div>
+            <div class="kf-view"><div class="pv" data-style="minimal" data-font="sans"></div></div>
+            </div>
+            <span class="kf-island" aria-hidden="true"><i></i></span>
+            <svg class="kf-notch" viewBox="0 0 162 25" aria-hidden="true"><path d="M0 0H162C158 0 158 1 158 4V17Q158 25 150 25H12Q4 25 4 17V4C4 1 4 0 0 0Z" fill="#0b0b0c"/><circle cx="81" cy="11" r="3.2" fill="#16181c"/><circle cx="81" cy="11" r="1.4" fill="#1f2a3a"/></svg>
+          </div>
+        </div>
+      </div>
+      <form class="kf-opts" novalidate></form>
+    </div>
+    <button type="button" class="kf-peek" aria-label="Se forhåndsvisningen av nettsiden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5h3" stroke-linecap="round"/></svg><span>Se nettsiden</span><i></i></button>
+    <div class="kf-bar"><div class="kf-bar-in"><div class="kf-bar-txt"><b class="kf-bar-n"></b><span class="kf-bar-s"></span></div><a class="kf-btn" href="#oppsummering"><span class="kf-long">Se&nbsp;o</span><span class="kf-short">O</span>ppsummering</a></div></div>
+    <div class="kf-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="kf-mt"><div class="kf-modal-box"><button type="button" class="kf-x" aria-label="Lukk">×</button><div class="kf-modal-c"></div></div></div>
+    <div class="kf-toast" role="status"></div>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <h2 id="footer-title" class="visually-hidden">Om nettstedet</h2>
+    <div class="ft-inner">
+      <div class="ft-top">
+        <a class="ft-brand" href="#top" data-to-top aria-label="Orion Produksjon – til toppen">
+          <svg viewBox="737 193 380 380" aria-hidden="true"><path d="M857.27,321.28c-20.17,15.69-32.83,38.33-34.85,63.68-3.48,43.7,23.11,84.84,64.56,100.26,32.34,12.03,67.79,4.73,92.7-18.96,15.12-14.38,24.89-33,29.09-53.52,6.2-30.34.76-61.74-15.66-87.77-21.23-33.67-59.53-51.42-99.34-46.29-30.61,3.95-56.08,19.29-77.03,42.1,16.45-23.58,44.22-38.2,72.21-43.57,19.82-3.8,39.91-3.48,58.83,1.35,52.39,12.54,87.47,58.45,86.42,111.13-.83,41.4-25.1,77.99-64.14,94.59-58.92,25.04-132.43-.76-151.16-63.65-14.03-47.11,11.95-97.32,60.12-112.14-7.42,5.03-14.92,7.5-21.75,12.81"/><path d="M927.73,203.5c3,120,3,153,15,165s45,12,165,15c-120,3-153,3-165,15s-12,45-15,165c-3-120-3-153-15-165s-45-12-165-15c120-3,153-3,165-15s12-45,15-165Z"/></svg>
+          <span>Orion Produksjon</span>
+        </a>
+        <p class="ft-tag">Film, foto, drone og design – direkte fra personen som lager det.</p>
+      </div>
+
+      <nav class="ft-cols" aria-label="Bunntekst">
+        <div class="ft-col">
+          <h3>Tjenester</h3>
+          <ul>
+            <li><a href="tjenester.html#film">Film og videoproduksjon</a></li>
+            <li><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li>
+            <li><span class="ft-soon" aria-disabled="true"><span>Markedsføring &amp; strategi</span><em>Kommer snart</em></span></li>
+            <li><span class="ft-soon" aria-disabled="true"><span>AI &amp; automatisering</span><em>Kommer snart</em></span></li>
+            <li><span class="ft-soon" aria-disabled="true"><span>App</span><em>Kommer</em></span></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h3>Orion</h3>
+          <ul>
+            <li><a href="om.html?orion">Om Orion</a></li>
+            <li><a href="index.html#prosjekter">Tidligere prosjekter</a></li>
+            <li><a href="index.html?kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h3>Kom i gang</h3>
+          <ul>
+            <li><a href="index.html?kontakt">Diskuter en idé</a></li>
+            <li><a href="index.html?pris">Beregn en pris</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h3>Kontakt</h3>
+          <ul>
+            <li><a href="mailto:info@orionproduksjon.no">info@orionproduksjon.no</a></li>
+            <li><button class="ft-place" type="button" aria-haspopup="dialog">Follo / Oslo-området</button></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="ft-social" aria-label="Sosiale medier">
+        <a href="https://www.instagram.com/orion.produksjon" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+        <a class="off" aria-disabled="true" aria-label="YouTube (kommer)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.2 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a>
+        <a href="https://www.tiktok.com/@orion.produksjon" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.7 3.7 0 1 1-3.7-3.7M14.5 3c.4 2.6 2.1 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="off" aria-disabled="true" aria-label="LinkedIn (kommer)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-3.4c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.4M11.5 10.5v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
+      </div>
+
+      <div class="ft-bottom">
+        <p>© <span data-year>2026</span> Orion Produksjon.</p>
+        <ul class="ft-legal">
+          <li><a href="personvern.html">Personvern</a></li>
+          <li><a href="personvern.html#lagring">Informasjonskapsler</a></li>
+          <li><a href="vilkar.html">Vilkår</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/legal.js"></script>
+  <script>
+    // «Kommer snart»-punktene i menyen: ingen navigasjon, menyen blir stående åpen, merket vises ved trykk
+    document.querySelectorAll('.mm-soon').forEach((el) => el.addEventListener('click', (e) => {
+      e.preventDefault(); e.stopPropagation();
+      el.classList.add('tapped'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('tapped'), 1800);
+    }));
+  </script>
+  <script type="module" src="js/ft-map.js"></script>
+  <script src="js/gnav.js"></script>
+  <script src="js/konfig.js"></script>
+</body>
+</html>

@@ -100,3 +100,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   .tj-media { --e: 1 !important; }
   .tj-dock { transition: none; }
 }
+
+/* Lenke til stjerneanimasjonen (egen side) */
+.tj-try { margin: 28px 0 0; text-align: center; }

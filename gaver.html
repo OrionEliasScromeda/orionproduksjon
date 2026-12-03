@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="no" class="dark" data-pal="0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Lett versjon: alle mobiler/nettbrett, svake maskiner (≤ 4 GB minne), sparemodus, treg tilkobling eller lav bildefrekvens
+       får html.lite – samme design, men uten de tyngste effektene. Test med ?lite eller ?full (huskes i fanen). */
+    (function () { try {
+      var d = document.documentElement, n = navigator, c = n.connection || {}, q = location.search, k = 'orion-lite', s = sessionStorage, m;
+      if (matchMedia('(pointer: coarse)').matches) d.classList.add('touch');   // mobil/nettbrett
+      if (/[?&]full\b/.test(q)) s.setItem(k, '0'); else if (/[?&]lite\b/.test(q)) s.setItem(k, '1');
+      m = s.getItem(k);
+      // to versjoner: PC får alltid den fulle, telefon/nettbrett alltid den lette (?lite / ?full overstyrer)
+      if (m ? m === '1' : d.classList.contains('touch')) d.classList.add('lite');
+    } catch (e) {} })();
+  </script>
+  <title>Gaver – Orion Produksjon</title>
+  <meta name="description" content="Gi bedriften din gaven den fortjener til jul – film, foto, drone, logo og animasjon fra Orion Produksjon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/gnav.css">
+  <link rel="stylesheet" href="css/gaver.css">
+</head>
+<body>
+  <header class="gn">
+    <div class="gn-in">
+      <a class="gn-logo" href="index.html" aria-label="Orion Produksjon – forsiden"><img src="img/orion-mark.svg" alt="" width="15" height="15"></a>
+      <ul class="gn-links">
+          <li data-fly="om"><a href="om.html">Om</a></li>
+          <li data-fly="film"><a href="tjenester.html#film">Film og video</a></li>
+          <li data-fly="nettsider"><a href="nettsider.html">Nettsider</a></li>
+          <li data-fly="mark" class="gn-soon"><span tabindex="0" aria-disabled="true">Markedsføring</span></li>
+          <li data-fly="ai" class="gn-soon"><span tabindex="0" aria-disabled="true">AI</span></li>
+          <li data-fly="app" class="gn-soon"><span tabindex="0" aria-disabled="true">App</span></li>
+          <li data-fly="priser"><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li>
+          <li data-fly="gaver" class="active"><a href="gaver.html">Gaver</a></li>
+        </ul>
+      </div>
+      <div class="gn-fly" aria-hidden="true">
+        <div class="gn-fly-sec" data-fly="om">
+          <div class="gn-fly-col"><h2>Om Orion Produksjon</h2><ul class="gn-fly-big"><li><a href="om.html">Om Orion</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="personvern.html">Personvern</a></li><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="film">
+          <div class="gn-fly-col"><h2>Film og videoproduksjon</h2><ul class="gn-fly-big"><li><a href="tjenester.html#film">Film &amp; videoproduksjon</a></li><li><a href="tjenester.html#foto">Foto &amp; drone</a></li><li><a href="tjenester.html#design">Grafisk design &amp; animasjon</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="index.html#arbeid">Tidligere prosjekter</a></li><li><a href="stjerne.html">Prøv stjerneanimasjonen</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="nettsider">
+          <div class="gn-fly-col"><h2>Nettsider &amp; digitale løsninger</h2><ul class="gn-fly-big"><li><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li><li><a href="nettsider.html#bygg">Bygg din nettside</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="mark">
+          <div class="gn-fly-col"><h2>Markedsføring &amp; strategi</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Synlighet, annonser og innhold som treffer riktig.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="ai">
+          <div class="gn-fly-col"><h2>AI &amp; automatisering</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Smarte verktøy som sparer deg for tid.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="app">
+          <div class="gn-fly-col"><h2>App</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Egne apper for iPhone og Android.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="priser">
+          <div class="gn-fly-col"><h2>Priser</h2><ul class="gn-fly-big"><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li><li><a href="index.html?pris">Beregn en pris</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="gaver">
+          <div class="gn-fly-col"><h2>Gaver</h2><ul class="gn-fly-big"><li><a href="gaver.html">Gi bedriften en gave</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+      </div>
+    </header>
+    <div class="gn-dim" aria-hidden="true"></div>
+
+  <p class="gn-promo">Gi bedriften din gaven den fortjener til jul! <a href="index.html?kontakt">Ta kontakt ›</a></p>
+
+  <main>
+    <section class="g-hero" aria-labelledby="g-title">
+      <h1 class="g-title" id="g-title">Gaver</h1>
+      <svg class="gift" viewBox="0 0 500 500" role="img" aria-label="En stjerne pakket inn som en gave">
+      <defs>
+        <clipPath id="g-star"><path d="M250.0,14.0C254.7,167.4 332.6,245.3 486.0,250.0C332.6,254.7 254.7,332.6 250.0,486.0C245.3,332.6 167.4,254.7 14.0,250.0C167.4,245.3 245.3,167.4 250.0,14.0Z"/></clipPath>
+        <clipPath id="gc0"><rect x="0" y="0" width="250" height="250"/></clipPath>
+        <clipPath id="gc1"><rect x="250" y="0" width="250" height="250"/></clipPath>
+        <clipPath id="gc2"><rect x="0" y="250" width="250" height="250"/></clipPath>
+        <clipPath id="gc3"><rect x="250" y="250" width="250" height="250"/></clipPath>
+      </defs>
+      <g clip-path="url(#g-star)">
+        <g class="g-q" clip-path="url(#gc0)" data-q="0"></g>
+        <g class="g-q" clip-path="url(#gc1)" data-q="1"></g>
+        <g class="g-q" clip-path="url(#gc2)" data-q="2"></g>
+        <g class="g-q" clip-path="url(#gc3)" data-q="3"></g>
+        <g class="g-ribbon"><rect x="242" y="0" width="16" height="500"/><rect x="0" y="242" width="500" height="16"/></g>
+      </g>
+      <g class="g-bow" transform="translate(250 250) scale(.78)">
+        <path d="M0 0 C-22 -46 -96 -66 -100 -26 C-103 4 -48 8 0 0"/>
+        <path d="M0 0 C22 -46 96 -66 100 -26 C103 4 48 8 0 0"/>
+        <path d="M0 0 L-58 64 M0 0 L58 64"/>
+      </g>
+    </svg>
+      <div class="g-side">
+        <h2>Gi bedriften din gaven den fortjener til jul!</h2>
+        <p>Trenger du hjelp til å velge? <a href="index.html?kontakt">Ta kontakt</a></p>
+      </div>
+    </section>
+
+    <section class="g-ideas" aria-labelledby="g-ideas-t">
+      <h2 id="g-ideas-t">Gaveideer for bedriften. <span>Noe dere har glede av hele året.</span></h2>
+      <div class="g-cards">
+        <a class="g-card" href="tjenester.html#film">
+          <p class="g-kicker">Film og video</p>
+          <h3>En film som viser hvem dere er.</h3>
+          <p>Bedriftsfilm, reklame eller innhold til sosiale medier – fra idé til ferdig klipp.</p>
+          <span class="g-more">Les mer<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="g-card" href="tjenester.html#foto">
+          <p class="g-kicker">Foto og drone</p>
+          <h3>Nye bilder, fra bakken og fra lufta.</h3>
+          <p>Bilder av folk, lokaler og prosjekter – til nettside, presse og markedsføring.</p>
+          <span class="g-more">Les mer<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="g-card" href="tjenester.html#design">
+          <p class="g-kicker">Design og animasjon</p>
+          <h3>Gi logoen liv.</h3>
+          <p>Logo, grafikk og animasjon som får dere til å skille dere ut.</p>
+          <span class="g-more">Les mer<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="g-cta" aria-labelledby="g-cta-t">
+      <h2 id="g-cta-t">Fortell hva du ser for deg.</h2>
+      <p>Uforpliktende. Du betaler ingenting før du har sagt ja.</p>
+      <div class="g-btns">
+        <a class="primary" href="index.html?kontakt">Diskuter en idé</a>
+        <a href="index.html?pris">Beregn en pris</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="g-foot">
+    <p>© 2026 Orion Produksjon · <a href="personvern.html">Personvern</a> · <a href="vilkar.html">Vilkår</a></p>
+  </footer>
+
+  <script src="js/gift.js"></script>
+  <script src="js/gnav.js"></script>
+</body>
+</html>

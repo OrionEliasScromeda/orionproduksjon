@@ -22,10 +22,64 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/om.css">
   <link rel="stylesheet" href="css/legal.css">
+  <link rel="stylesheet" href="css/gnav.css">
 </head>
 <body id="top">
   <a class="skip" href="#innhold">Hopp til innhold</a>
   <!-- Topplinje -->
+  <!-- Menylinja øverst (som apple.com), samme som på forsiden -->
+    <header class="gn">
+      <div class="gn-in">
+        <a class="gn-logo" href="index.html" aria-label="Orion Produksjon – forsiden"><img src="img/orion-mark.svg" alt="" width="15" height="15"></a>
+        <ul class="gn-links">
+          <li data-fly="om"><a href="om.html">Om</a></li>
+          <li data-fly="film"><a href="tjenester.html#film">Film og video</a></li>
+          <li data-fly="nettsider"><a href="nettsider.html">Nettsider</a></li>
+          <li data-fly="mark" class="gn-soon"><span tabindex="0" aria-disabled="true">Markedsføring</span></li>
+          <li data-fly="ai" class="gn-soon"><span tabindex="0" aria-disabled="true">AI</span></li>
+          <li data-fly="app" class="gn-soon"><span tabindex="0" aria-disabled="true">App</span></li>
+          <li data-fly="priser"><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li>
+          <li data-fly="gaver"><a href="gaver.html">Gaver</a></li>
+          <li class="gn-keep gn-go"><a href="tjenester.html">Kom i gang</a></li>
+        </ul>
+      </div>
+      <div class="gn-fly" aria-hidden="true">
+        <div class="gn-fly-sec" data-fly="om">
+          <div class="gn-fly-col"><h2>Om Orion Produksjon</h2><ul class="gn-fly-big"><li><a href="om.html">Om Orion</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="personvern.html">Personvern</a></li><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="film">
+          <div class="gn-fly-col"><h2>Film og videoproduksjon</h2><ul class="gn-fly-big"><li><a href="tjenester.html#film">Film &amp; videoproduksjon</a></li><li><a href="tjenester.html#foto">Foto &amp; drone</a></li><li><a href="tjenester.html#design">Grafisk design &amp; animasjon</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="index.html#arbeid">Tidligere prosjekter</a></li><li><a href="stjerne.html">Prøv stjerneanimasjonen</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="nettsider">
+          <div class="gn-fly-col"><h2>Nettsider &amp; digitale løsninger</h2><ul class="gn-fly-big"><li><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li><li><a href="nettsider.html#bygg">Bygg din nettside</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="mark">
+          <div class="gn-fly-col"><h2>Markedsføring &amp; strategi</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Synlighet, annonser og innhold som treffer riktig.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="ai">
+          <div class="gn-fly-col"><h2>AI &amp; automatisering</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Smarte verktøy som sparer deg for tid.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="app">
+          <div class="gn-fly-col"><h2>App</h2><ul class="gn-fly-big gn-fly-soon"><li><span>Kommer snart</span></li></ul><p class="gn-fly-note">Egne apper for iPhone og Android.</p></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li><li><a href="index.html?pris">Beregn en pris</a></li><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="priser">
+          <div class="gn-fly-col"><h2>Priser</h2><ul class="gn-fly-big"><li><a href="prisgrunnlaget.html">Prisgrunnlaget</a></li><li><a href="index.html?pris">Beregn en pris</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Mer</h2><ul class="gn-fly-small"><li><a href="vilkar.html">Vilkår</a></li><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+        <div class="gn-fly-sec" data-fly="gaver">
+          <div class="gn-fly-col"><h2>Gaver</h2><ul class="gn-fly-big"><li><a href="gaver.html">Gi bedriften en gave</a></li></ul></div>
+          <div class="gn-fly-col"><h2>Kom i gang</h2><ul class="gn-fly-small"><li><a href="index.html?kontakt">Ta kontakt</a></li></ul></div>
+        </div>
+      </div>
+    </header>
+    <div class="gn-dim" aria-hidden="true"></div>
   <header class="om-top">
     <a class="om-pill om-back" href="index.html" aria-label="Tilbake til forsiden">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -50,7 +104,7 @@
             <ul class="mm-big">
               <li style="--k:0"><a href="om.html">Om</a></li>
               <li style="--k:1"><a class="mm-more" href="tjenester.html#film" aria-controls="mm-film"><span class="mm-more-text">Film og videoproduksjon<small>3 tjenester · Film, foto &amp; drone, design</small></span><span class="mm-badge" aria-hidden="true"><svg class="mm-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
-              <li style="--k:2"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">Nettsider &amp; digitale løsninger<span class="soon-wrap"><span class="soon-tag">Kommer snart</span></span></a></li>
+              <li style="--k:2"><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li>
               <li style="--k:3"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">Markedsføring &amp; strategi<span class="soon-wrap"><span class="soon-tag">Kommer snart</span></span></a></li>
               <li style="--k:4"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">AI &amp; automatisering<span class="soon-wrap"><span class="soon-tag">Kommer snart</span></span></a></li>
               <li style="--k:5"><a class="mm-soon" role="link" aria-disabled="true" tabindex="0">App<span class="soon-wrap"><span class="soon-tag">Kommer</span></span></a></li>
@@ -244,7 +298,7 @@
           <h3>Tjenester</h3>
           <ul>
             <li><a href="tjenester.html#film">Film og videoproduksjon</a></li>
-            <li><span class="ft-soon" aria-disabled="true"><span>Nettsider &amp; digitale løsninger</span><em>Kommer snart</em></span></li>
+            <li><a href="nettsider.html">Nettsider &amp; digitale løsninger</a></li>
             <li><span class="ft-soon" aria-disabled="true"><span>Markedsføring &amp; strategi</span><em>Kommer snart</em></span></li>
             <li><span class="ft-soon" aria-disabled="true"><span>AI &amp; automatisering</span><em>Kommer snart</em></span></li>
             <li><span class="ft-soon" aria-disabled="true"><span>App</span><em>Kommer</em></span></li>
@@ -301,5 +355,6 @@
     }));
   </script>
   <script type="module" src="js/ft-map.js"></script>
+  <script src="js/gnav.js"></script>
 </body>
 </html>
