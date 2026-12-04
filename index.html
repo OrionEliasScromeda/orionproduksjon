@@ -686,6 +686,9 @@
   </style>
   <link rel="stylesheet" href="css/create.css">
   <link rel="stylesheet" href="css/gnav.css">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 </head>
 <body>
   <!-- Forsiden: Orion-logoen eksploderer til en blekktråd som følger scrollingen (js/thread.js, css/thread.css) -->
@@ -1504,6 +1507,35 @@
   </script>
   <script src="js/hero-flow.js"></script>
   <script src="js/hero-top.js"></script>
+  <script>
+    // forsiden: tekstene toner jevnt inn og glir litt opp når de scrolles inn nedenfra, og toner forsiktig ut øverst (som på apple.com)
+    (() => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const els = [...document.querySelectorAll('.home-bento :is(.hb-h, .hb-sub, .hb-head .home-more, .hb-box h3, .hb-box p, .hb-box .home-more)')];
+      if (!els.length) return;
+      els.forEach((el) => { el.style.willChange = 'opacity, transform'; if (getComputedStyle(el).display === 'inline') el.style.display = 'inline-block'; });
+      const ease = (x) => x * x * (3 - 2 * x);
+      const c01 = (x) => Math.min(1, Math.max(0, x));
+      let raf = 0;
+      const update = () => {
+        raf = 0;
+        const vh = innerHeight;
+        for (const el of els) {
+          const r = el.getBoundingClientRect();
+          const y = (r.top + Math.min(r.height, vh * .3) * .5) / vh;     // hvor linjen står på skjermen (0 = toppen, 1 = bunnen)
+          const inn = ease(c01((.94 - y) / .30));                         // toner inn fra bunnen og opp mot to tredjedeler av skjermen
+          const ut = ease(c01((y - .02) / .16));                          // toner forsiktig ut helt øverst
+          const o = Math.min(inn, ut);
+          el.style.opacity = o.toFixed(3);
+          el.style.transform = `translate3d(0, ${((1 - inn) * 34).toFixed(1)}px, 0)`;
+        }
+      };
+      const kick = () => { if (!raf) raf = requestAnimationFrame(update); };
+      addEventListener('scroll', kick, { passive: true });
+      addEventListener('resize', kick);
+      update();
+    })();
+  </script>
   <script>
   </script>
   <script>
