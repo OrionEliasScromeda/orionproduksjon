@@ -69,12 +69,12 @@ void main(){
   c+=vec3(.55,.68,.90)*.5*exp(-d*80.);
   c+=vec3(.25,.36,.62)*.25*smoothstep(.7,1.,sin(d*180.+X*6.+w.x*6.+t*.8))*smoothstep(.12,.0,d);
   col=mix(col,c,m);
-  // ekte filmkorn: fint, i skjermens egne piksler, lever med ~24 bilder/s
-  float fr=floor(t*24.);
+  // svært fint, stillestående korn (ikke flimrende TV-støy) – bare nok til å hindre fargebånd i gradientene
+  float fr=0.;
   float n=(hash(gl_FragCoord.xy+fr*17.3)+hash(gl_FragCoord.xy*1.37+fr*5.1)+hash(gl_FragCoord.xy*.71-fr*3.7))/3.-.5;
   float lum=dot(col,vec3(.3,.59,.11));
-  col+=n*mix(.06,.16,1.-lum);
-  col*=1.+n*.10;
+  col+=n*mix(.018,.032,1.-lum);
+  col*=1.+n*.03;
   gl_FragColor=vec4(col,1.);
 }`;
   const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
