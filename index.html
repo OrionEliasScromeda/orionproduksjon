@@ -175,7 +175,7 @@
     }
     .mix-spin i { position: absolute; width: 55%; height: 55%; border-radius: 50%; mix-blend-mode: screen; opacity: .75;
       transform: translate(calc((1 - var(--mix, 0)) * var(--dx)), calc((1 - var(--mix, 0)) * var(--dy))); }
-    .mix-spin i:nth-child(1) { background: #1d3fae; left: 5%;  top: 8%;  --dx: -30%; --dy: -20%; }
+    .mix-spin i:nth-child(1) { background: #d7262f; left: 5%;  top: 8%;  --dx: -30%; --dy: -20%; }
     .mix-spin i:nth-child(2) { background: #2f5f9e; right: 5%; top: 5%;  --dx: 30%;  --dy: -25%; }
     .mix-spin i:nth-child(3) { background: #e9741c; left: 25%; top: 40%; --dx: -10%; --dy: 35%; }
     .mix-spin i:nth-child(4) { background: #7b3ff2; right: 8%; bottom: 6%; --dx: 35%; --dy: 25%; }
@@ -269,25 +269,22 @@
     .reel-cta {
       display: inline-flex; align-items: center; gap: 2px;
       height: 36px; padding: 0 10px 0 16px; border-radius: 999px;
-      /* tone i tone med fargedelen: en dypere nyanse av samme farge + tynn lys kant, som glass */
-      background: color-mix(in srgb, var(--c) 80%, #000); color: rgba(255,255,255,0.92);
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14), 0 1px 2px rgba(0,0,0,0.12);
+      background: rgba(0,0,0,0.16); color: rgba(255,255,255,0.86);
       font-family: var(--font-text); font-size: 14px; font-weight: 500; letter-spacing: -0.01em;
       text-decoration: none; white-space: nowrap;
       transition: background-color .2s, color .2s;
     }
     .reel-cta svg { width: 15px; height: 15px; opacity: .8; transition: transform .25s ease; }
-    .reel-cta:hover { background: color-mix(in srgb, var(--c) 70%, #000); color: #fff; }
+    .reel-cta:hover { background: rgba(0,0,0,0.26); color: #fff; }
     .reel-cta:hover svg { transform: translateX(2px); }
     .reel-cta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
     .reel-toggle {
       width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer;
       display: grid; place-items: center;
-      background: color-mix(in srgb, var(--c) 80%, #000); color: #fff;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14), 0 1px 2px rgba(0,0,0,0.12);
+      background: rgba(0,0,0,0.22); color: #fff;
       transition: background-color .2s;
     }
-    .reel-toggle:hover { background: color-mix(in srgb, var(--c) 70%, #000); }
+    .reel-toggle:hover { background: rgba(0,0,0,0.36); }
     .reel-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
     .reel-toggle svg { width: 16px; height: 16px; fill: currentColor; }
     .reel-toggle .i-play, .reel-item.paused .reel-toggle .i-pause { display: none; }
@@ -740,7 +737,7 @@
   <!-- Videoer: hver fargedel har sin egen faste videoramme som bare synes innenfor delen,
        så den neste videoen "vaskes" inn når fargegrensen skroller forbi (som på apple.com) -->
   <section class="reel" aria-label="Utvalgte prosjekter">
-    <div class="reel-item" id="prosjekter" style="--c:#1d3fae" data-src="video/01">
+    <div class="reel-item" id="prosjekter" style="--c:#d7262f" data-src="video/01">
       <div class="reel-fixed">
         <div class="reel-frame"><video muted playsinline loop preload="none" poster="video/01-poster.jpg" aria-label="Intro – Orion Elias"></video></div>
         <div class="reel-bar">

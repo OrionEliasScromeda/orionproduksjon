@@ -29,7 +29,7 @@
   opacity: .32; mix-blend-mode: screen;
   animation: drift 28s ease-in-out infinite alternate;
 }
-.aurora i:nth-child(1) { background: #1d3fae; left: -6%; top: 2%; }
+.aurora i:nth-child(1) { background: #d7262f; left: -6%; top: 2%; }
 .aurora i:nth-child(2) { background: #2f5f9e; right: -8%; top: -4%; animation-duration: 34s; animation-delay: -6s; }
 .aurora i:nth-child(3) { background: #e9741c; left: 22%; top: 40%; opacity: .2; animation-duration: 31s; animation-delay: -12s; }
 .aurora i:nth-child(4) { background: #7b3ff2; right: 4%; top: 46%; animation-duration: 38s; animation-delay: -3s; }
@@ -747,7 +747,7 @@ html.touch .ww, html.touch .reel-fixed, html.touch .create, html.touch .btn-pin,
 html.touch .create .reveal, html.touch .create .reveal.scrollfade { filter: none !important; }
 html.lite .aurora { filter: none !important; }
 html.lite .aurora i { animation: none !important; mix-blend-mode: normal; background: radial-gradient(closest-side, var(--ac), transparent) !important; }
-html.lite .aurora i:nth-child(1) { --ac: #1d3fae; } html.lite .aurora i:nth-child(2) { --ac: #2f5f9e; }
+html.lite .aurora i:nth-child(1) { --ac: #d7262f; } html.lite .aurora i:nth-child(2) { --ac: #2f5f9e; }
 html.lite .aurora i:nth-child(3) { --ac: #e9741c; } html.lite .aurora i:nth-child(4) { --ac: #7b3ff2; }
 html.lite .aurora i:nth-child(5) { --ac: #1f9d55; }
 html.lite .path::before, html.lite .path::after { animation: none !important; }
