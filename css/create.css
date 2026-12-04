@@ -756,3 +756,16 @@ html.lite .create-title { animation: none !important; }   /* glansen i tittelen 
 @media (prefers-reduced-motion: reduce) {
   .aurora i, .path::before, .path::after { animation: none !important; }
 }
+
+/* «Orion Produksjon» i bunnteksten med samme ordmerke som logoen øverst på forsiden */
+.ft-wm { display: inline-flex; flex-direction: column; align-items: center; gap: 5px; }
+.ft-wm svg { display: block; height: auto; fill: #f5f5f7; filter: none; width: auto; overflow: visible; }
+.ft-brand .ft-wm svg path { fill: #f5f5f7; }
+.ft-wm .ft-wm-orion { width: 116px; height: auto; }
+.ft-wm .ft-wm-prod { width: 84px; height: auto; }
+/* uten stjerne: ordmerket står alene helt ute i venstre hjørne */
+.ft-brand > svg { display: none; }
+.ft-brand { gap: 0; }
+.ft-wm { align-items: center; }   /* PRODUKSJON midtstilt under ORION, som i logoen */
+/* ordmerket nederst, midtstilt under alt annet */
+.ft-end { display: flex; justify-content: center; margin-top: 40px; }

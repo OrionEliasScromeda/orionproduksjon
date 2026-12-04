@@ -29,45 +29,45 @@ void main(){
   // felles virvelfelt for fargeskyene inni lagene
   vec2 w=vec2(fbm(vec2(X*1.6,y*2.2)+vec2(t*.06,0.)),fbm(vec2(X*1.6+5.2,y*2.2+1.3)-vec2(0.,t*.05)));
   // himmel: hvit -> isblaa, med et varmt hvitt lys bak toppen (som kometen)
-  vec3 col=mix(vec3(.86,.90,1.),vec3(.975,.982,1.),smoothstep(.25,.9,y));
+  vec3 col=mix(vec3(.86,.90,.97),vec3(.975,.982,.995),smoothstep(.25,.9,y));
   col+=vec3(1.,.98,.95)*.35*g(x,.36,.22)*g(y,.50,.16);
   float h,d,m;vec3 c;
   // 1) bakerste rygg: isblaa dis
   h=ridge(x,X,.50+.07*g(x,.36,.14),.045,1.,t,.07);
   d=h-y;m=smoothstep(.02,-.02,-d);
-  c=mix(vec3(.72,.79,1.),vec3(.56,.64,1.),smoothstep(0.,.18,d));
-  c=mix(c,vec3(.80,.78,1.),.35*w.x);
+  c=mix(vec3(.73,.82,.96),vec3(.60,.70,.88),smoothstep(0.,.18,d));
+  c=mix(c,vec3(.78,.84,.95),.35*w.x);
   col=mix(col,c,m*.9);
   // 2) lys blaa/fiolett
   float h2=ridge(x,X,.43+.03*g(x,.78,.18),.05,4.,t,.09);
   col*=1.-.10*smoothstep(.07,0.,y-h2)*m;                       // myk skygge paa laget bak
   d=h2-y;m=smoothstep(.016,-.016,-d);
-  c=mix(vec3(.50,.58,1.),vec3(.40,.38,.96),smoothstep(.2,.8,w.y));
+  c=mix(vec3(.48,.60,.82),vec3(.40,.52,.76),smoothstep(.2,.8,w.y));
   c=mix(c*.98,c*.80,smoothstep(0.,.16,d));
   col=mix(col,c,m);
   // 3) elektrisk blaa med fiolette skyer
   float h3=ridge(x,X,.36,.075,7.,t,.11);
   col*=1.-.16*smoothstep(.07,0.,y-h3)*smoothstep(-.01,.01,h2-y);
   d=h3-y;m=smoothstep(.013,-.013,-d);
-  c=mix(vec3(.17,.38,1.),vec3(.36,.27,.98),smoothstep(.3,.75,w.x));
+  c=mix(vec3(.26,.42,.72),vec3(.30,.40,.66),smoothstep(.3,.75,w.x));
   c=mix(c,c*.7,smoothstep(0.,.18,d));
-  c+=vec3(.55,.70,1.)*.55*exp(-d*55.);                        // lys paa toppen
+  c+=vec3(.62,.74,.94)*.55*exp(-d*55.);                        // lys paa toppen
   col=mix(col,c,m);
   // 4) dyp kongeblaa med glans
   float h4=ridge(x,X,.26-.04*x,.06,11.,t,.13);
   col*=1.-.22*smoothstep(.08,0.,y-h4)*smoothstep(-.01,.01,h3-y);
   d=h4-y;m=smoothstep(.011,-.011,-d);
-  c=mix(vec3(.08,.20,.72),vec3(.05,.12,.48),smoothstep(0.,.16,d));
-  c=mix(c,vec3(.20,.28,.85),.35*smoothstep(.45,.8,w.y));
-  c+=vec3(.45,.65,1.)*.6*exp(-d*70.);
+  c=mix(vec3(.10,.20,.46),vec3(.05,.12,.31),smoothstep(0.,.16,d));
+  c=mix(c,vec3(.18,.30,.58),.35*smoothstep(.45,.8,w.y));
+  c+=vec3(.52,.66,.90)*.6*exp(-d*70.);
   col=mix(col,c,m);
   // 5) forgrunn: marine -> midnatt, med lyse silkestriper
   float h5=ridge(x,X,.16-.03*x,.055,15.,t,.15);
   col*=1.-.28*smoothstep(.09,0.,y-h5)*smoothstep(-.01,.01,h4-y);
   d=h5-y;m=smoothstep(.01,-.01,-d);
-  c=mix(vec3(.05,.10,.32),vec3(.02,.04,.14),smoothstep(0.,.14,d));
-  c+=vec3(.55,.75,1.)*.5*exp(-d*80.);
-  c+=vec3(.25,.40,.80)*.25*smoothstep(.7,1.,sin(d*180.+X*6.+w.x*6.+t*.8))*smoothstep(.12,.0,d);
+  c=mix(vec3(.04,.08,.22),vec3(.02,.04,.14),smoothstep(0.,.14,d));
+  c+=vec3(.55,.68,.90)*.5*exp(-d*80.);
+  c+=vec3(.25,.36,.62)*.25*smoothstep(.7,1.,sin(d*180.+X*6.+w.x*6.+t*.8))*smoothstep(.12,.0,d);
   col=mix(col,c,m);
   // ekte filmkorn: fint, i skjermens egne piksler, lever med ~24 bilder/s
   float fr=floor(t*24.);
